@@ -7,7 +7,7 @@ import java.util.Map;
 
 public class Plataforma {
 
-    private final Map<String, Jogador> jogadores;
+    private Map<String, Jogador> jogadores;
 
     public Plataforma() {
         jogadores = new HashMap<>();
