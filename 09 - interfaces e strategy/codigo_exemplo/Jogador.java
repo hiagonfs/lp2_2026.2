@@ -47,8 +47,12 @@ public class Jogador {
                     "A perda deve ser um número maior que zero.");
         }
 
-        //perder mais XP do que se possui deixa o total em zero.
-        totalXP = Math.max(0, totalXP - quantidade);
+        // Perder mais XP do que se possui deixa o total em zero.
+        totalXP = totalXP - quantidade;
+
+        if (totalXP < 0) {
+            totalXP = 0;
+        }
 
         //a troca também precisa ocorrer quando o XP diminui.
         atualizarEstrategia();
